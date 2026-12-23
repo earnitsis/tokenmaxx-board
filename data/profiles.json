@@ -3,16 +3,6 @@
   "updatedAt": "2026-12-23T00:09:00.000Z",
   "profiles": [
     {
-      "id": "sam-carlton",
-      "name": "Sam Carlton",
-      "handle": "@ThatGuySam",
-      "lifetimeTokens": 124545138730,
-      "peakTokens": 3614665746,
-      "longestTaskMinutes": 946,
-      "currentStreak": 164,
-      "longestStreak": 164
-    },
-    {
       "id": "elias-george",
       "name": "Elias George",
       "handle": "@earnitsis",
@@ -21,6 +11,16 @@
       "longestTaskMinutes": 2460,
       "currentStreak": 115,
       "longestStreak": 115
+    },
+    {
+      "id": "sam-carlton",
+      "name": "Sam Carlton",
+      "handle": "@ThatGuySam",
+      "lifetimeTokens": 124545138730,
+      "peakTokens": 3614665746,
+      "longestTaskMinutes": 946,
+      "currentStreak": 164,
+      "longestStreak": 164
     },
     {
       "id": "michael-wall",

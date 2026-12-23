@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:57:00.522Z",
+  "updatedAt": "2026-12-23T00:09:00.000Z",
   "profiles": [
     {
       "id": "sam-carlton",
@@ -16,11 +16,11 @@
       "id": "elias-george",
       "name": "Elias George",
       "handle": "@earnitsis",
-      "lifetimeTokens": 103100000000,
-      "peakTokens": 4300000000,
+      "lifetimeTokens": 194700000000,
+      "peakTokens": 10200000000,
       "longestTaskMinutes": 2460,
-      "currentStreak": 81,
-      "longestStreak": 81
+      "currentStreak": 115,
+      "longestStreak": 115
     },
     {
       "id": "michael-wall",
